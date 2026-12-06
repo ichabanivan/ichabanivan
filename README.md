@@ -28,6 +28,19 @@ React and TypeScript apps, and care most about front-end architecture and design
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/TECH-Rubicone/redux-saga-controller"><b>redux-saga-controller</b></a><br/>
+  A tool to simplify work with React, Redux and Redux-Saga
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/redux-saga-controller"><img src="https://img.shields.io/npm/v/redux-saga-controller?style=flat-square&color=CD0D2E&label=npm" alt="npm version of redux-saga-controller"></a>
+  <a href="https://www.npmjs.com/package/redux-saga-controller"><img src="https://img.shields.io/npm/dm/redux-saga-controller?style=flat-square&color=CD0D2E&label=downloads" alt="npm downloads per month of redux-saga-controller"></a>
+  <a href="https://www.npmjs.com/package/redux-saga-controller"><img src="https://img.shields.io/npm/d18m/redux-saga-controller?style=flat-square&color=CD0D2E&label=18%20months" alt="npm downloads of redux-saga-controller in the last 18 months"></a>
+  <a href="https://github.com/TECH-Rubicone/redux-saga-controller/stargazers"><img src="https://img.shields.io/github/stars/TECH-Rubicone/redux-saga-controller?style=flat-square&color=CD0D2E&label=stars" alt="GitHub stars of redux-saga-controller"></a>
+  <a href="https://github.com/TECH-Rubicone/redux-saga-controller/forks"><img src="https://img.shields.io/github/forks/TECH-Rubicone/redux-saga-controller?style=flat-square&color=CD0D2E&label=forks" alt="GitHub forks of redux-saga-controller"></a>
+</p>
+
 <br/>
 
 ## Tech stack
