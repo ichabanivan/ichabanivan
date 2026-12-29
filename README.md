@@ -7,7 +7,7 @@
   <a href="https://ichabanivan.github.io/"><b>CV site</b></a> ·
   <a href="https://www.linkedin.com/in/ivanchaban/">LinkedIn</a> ·
   <a href="https://t.me/ichabanivan">Telegram</a> ·
-  <a href="mailto:ichabanivan@gmail.com">Email</a>
+  <a href="mailto:ichaban.ivan+github@gmail.com">Email</a>
 </p>
 
 <br/>
